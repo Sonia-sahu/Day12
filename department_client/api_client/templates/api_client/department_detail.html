@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ department.name }}</title>
+</head>
+<body>
+    <h2>{{ department.name }}</h2>
+    <p><strong>Location:</strong> {{ department.location }}</p>
+    <p><strong>Head of Department:</strong> {{ department.head_of_department }}</p>
+    <a href="{% url 'department_list' %}">Back to list</a>
+</body>
+</html>

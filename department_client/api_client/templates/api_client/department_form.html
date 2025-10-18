@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ action }} Department</title>
+</head>
+<body>
+    <h2>{{ action }} Department</h2>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">{{ action }}</button>
+    </form>
+    <a href="{% url 'department_list' %}">Cancel</a>
+</body>
+</html>
